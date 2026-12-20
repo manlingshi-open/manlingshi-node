@@ -1,0 +1,7 @@
+# Written on the image by make-image.sh; not part of the repository (the clone stays clean).
+/licenses/OPEN_SOURCE.md
+/licenses/ComfyUI-LICENSE.txt
+/licenses/inventory/
+/www/licenses/
+/run/
+__pycache__/

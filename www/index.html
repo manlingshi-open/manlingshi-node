@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mls-node-page" content="autodl-v2">
+<title>漫灵师算力节点（MiniMax H3）</title>
+<style>
+  body { margin: 0; font: 16px/1.7 -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; color: #1f1f24; background: #f6f6f8; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .lead { color: #4a4a55; margin: 0 0 16px; }
+  .box { background: #fff; border: 1px solid #e2e2e8; border-radius: 10px; padding: 16px 20px; }
+  .warn { border-color: #e8c66b; background: #fffaf0; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  code { font: 14px/1.5 ui-monospace, Menlo, Consolas, monospace; background: #ececf1; padding: 1px 5px; border-radius: 4px; }
+  a { color: #4b3fd6; }
+  .small { font-size: 14px; color: #5c5c68; }
+</style>
+</head>
+<body>
+<main>
+  <h1>漫灵师算力节点（MiniMax H3）</h1>
+  <p class="lead">这是漫灵师专业版的算力节点。这个页面只是说明，不能在这里生成；请在漫灵师桌面版里用 SSH 连接这台实例并部署。</p>
+
+  <div class="box warn">
+    <strong>本镜像不含任何模型权重。</strong>部署时，实例上如果已有与漫灵师清单逐个校验一致的 MiniMax H3 文件（例如 AutoDL.Art 的公共模型）就直接使用，没有就由漫灵师向专业版用户下发。
+    本应用和本镜像非 MiniMax 官方，与 MiniMax 没有合作关系。
+  </div>
+
+  <h2>怎么用</h2>
+  <ol>
+    <li>在 AutoDL 或 AutoDL.Art 的实例页面复制这台实例的"SSH指令"和"SSH密码"。</li>
+    <li>打开漫灵师桌面版，用专业版账号登录。</li>
+    <li>打开头像菜单 → 模型管理 → 开源模型，选 MiniMax H3 部署；"部署到哪里"选"租 AutoDL 云 GPU"，在最后一步粘贴 SSH 登录指令和密码，点"连接并部署"。</li>
+    <li>等部署完成。这台实例上已经装好了运行环境。桌面版和镜像的版本对得上时，部署会跳过安装这一步。</li>
+    <li>回到漫灵师生成视频时，选你部署的 MiniMax H3。</li>
+  </ol>
+
+  <h2>注意</h2>
+  <ul>
+    <li>实例按运行时长计费。不用时请在 AutoDL 或 AutoDL.Art 的控制台关机。</li>
+    <li>生成服务只在这台实例的本机运行，不对外开放；任务只接受漫灵师下发的。</li>
+    <li>MiniMax H3 按《MiniMax H3 社区许可协议》提供，须遵守协议第 V 节和附件 A 的使用限制（协议不允许在欧盟、英国、韩国、美国使用）。漫灵师只在中国大陆提供 MiniMax H3。许可全文：<a href="licenses/MiniMax-H3-LICENSE.txt">MiniMax-H3-LICENSE.txt</a>（镜像内 <code>/root/manlingshi-node/licenses/MiniMax-H3-LICENSE.txt</code>，上游 <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE">MiniMax H3 LICENSE</a>）。</li>
+    <li>开源组件和源码获取方式：<a href="licenses/OPEN_SOURCE.md">OPEN_SOURCE.md</a>（镜像内 <code>/root/OPEN_SOURCE.md</code>）；漫灵师组件声明：<a href="licenses/NOTICE-manlingshi.md">NOTICE-manlingshi.md</a>。</li>
+    <li>这个页面不提供生成和上传，漫灵师也不在这里记录任何访问信息。</li>
+  </ul>
+
+  <p class="small">漫灵师官网：<a href="https://www.manlingshi.com/">www.manlingshi.com</a>　源码获取说明：<a href="https://www.manlingshi.com/legal/source-offer">www.manlingshi.com/legal/source-offer</a></p>
+</main>
+</body>
+</html>
